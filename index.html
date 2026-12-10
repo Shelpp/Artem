@@ -4,14 +4,13 @@
 <meta charset="utf-8">
 <title>Автобиография - Фахритдинов Артем</title>
 <style>
-  /* Общие стили для всего сайта */
   body { 
     font-family: Arial, sans-serif; 
     background: #f4f4f9; 
     color: #333; 
     margin: 0; 
     padding: 20px; 
-    scroll-behavior: smooth; /* Плавный переход */
+    scroll-behavior: smooth;
   }
   .container { 
     max-width: 800px; 
@@ -23,14 +22,13 @@
   }
   h1 { color: #2c3e50; text-align: center; }
   
-  /* Меню навигации */
   nav { 
     text-align: center; 
     margin-bottom: 40px; 
     padding: 15px; 
     background: #ecf0f1; 
     border-radius: 8px; 
-    position: sticky; /* Меню прилипает сверху */
+    position: sticky; 
     top: 0;
     z-index: 100;
   }
@@ -43,17 +41,24 @@
   }
   nav a:hover { color: #e74c3c; }
 
-  /* Стили для разделов (страниц) */
   .section { 
     margin-top: 30px; 
     padding: 20px; 
     border-top: 3px solid #3498db; 
-    scroll-margin-top: 80px; /* Отступ при прокрутке, чтобы меню не перекрывало текст */
+    scroll-margin-top: 80px; 
   }
   .section h2 { color: #34495e; }
   .section p { line-height: 1.6; font-size: 16px; }
   
-  /* Бегущая строка */
+  .section img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+  
   marquee { 
     color: #e74c3c; 
     font-weight: bold; 
@@ -71,7 +76,6 @@
   <h1>Сайт-автобиография</h1>
   <p style="text-align:center; font-size: 18px;">Фахритдинов Артем Алексеевич, группа 108</p>
 
-  <!-- Навигационное меню -->
   <nav>
     <a href="#home">Главная</a> | 
     <a href="#city">Город</a> | 
@@ -80,38 +84,38 @@
     <a href="#hobby">Хобби</a>
   </nav>
 
-  <!-- РАЗДЕЛ 1: ГЛАВНАЯ -->
   <div id="home" class="section">
     <h2>Добро пожаловать!</h2>
     <marquee behavior="scroll" direction="left">Привет! Это мой сайт-автобиография!</marquee>
+    <img src="artem_main.jpg" alt="Артем">
     <p>Меня зовут Артем. Я студент КубГУ. Здесь вы можете узнать о моем прошлом, настоящем и будущем. Выберите раздел в меню выше, чтобы узнать больше.</p>
   </div>
 
-  <!-- РАЗДЕЛ 2: ГОРОД -->
   <div id="city" class="section">
     <h2>Мой родной город — Краснодар</h2>
     <marquee behavior="alternate">Краснодар — лучший город на земле!</marquee>
+    <img src="artem_city.jpg" alt="Краснодар">
     <p>Я родился и вырос в Краснодаре. Это прекрасный южный город, который я очень люблю. Здесь много зелени, красивые парки и всегда теплая атмосфера. Я скучаю по родному городу, когда уезжаю, и всегда рад вернуться домой.</p>
   </div>
 
-  <!-- РАЗДЕЛ 3: ШКОЛА -->
   <div id="school" class="section">
     <h2>Мои школьные годы</h2>
     <marquee behavior="scroll" direction="right">Школа — это лучшие годы жизни!</marquee>
+    <img src="artem_school.jpg" alt="Школа">
     <p>Я учился в МБОУ СОШ № 100. Школьные годы оставили много теплых воспоминаний. У нас был дружный класс, мы часто ходили в походы и ездили на экскурсии. Я до сих пор скучаю по школьным друзьям и учителям.</p>
   </div>
 
-  <!-- РАЗДЕЛ 4: КУБГУ -->
   <div id="kubgu" class="section">
     <h2>Я в КубГУ!</h2>
     <marquee behavior="alternate">КубГУ — кузница будущих профессионалов!</marquee>
+    <img src="artem_kubgu.jpg" alt="КубГУ">
     <p>Сейчас я учусь в Кубанском государственном университете на экономическом факультете, направление «Международный менеджмент». Мне очень нравится учиться здесь: интересные предметы, отличные преподаватели и новые друзья. В будущем я вижу себя успешным менеджером в международной компании.</p>
   </div>
 
-  <!-- РАЗДЕЛ 5: ХОББИ -->
   <div id="hobby" class="section">
     <h2>Мое хобби</h2>
     <marquee behavior="scroll" direction="left">Найди время для любимого дела!</marquee>
+    <img src="artem_hobby.jpg" alt="Хобби">
     <p>В свободное время я люблю играть в компьютерные игры и заниматься спортом — особенно волейболом. Игры помогают мне расслабиться и отвлечься от учебы, а спорт держит меня в тонусе. Также я интересуюсь современными технологиями и люблю узнавать что-то новое.</p>
   </div>
 
